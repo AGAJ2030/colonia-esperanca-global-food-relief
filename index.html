@@ -1,181 +1,19 @@
 &lt;!doctype html&gt;
-&lt;html lang="pt-BR"&gt;
-&lt;head&gt;
-&lt;meta charset="UTF-8"&gt;
-&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
-&lt;title&gt;Colônia Esperança — Global Food Relief&lt;/title&gt;
-&lt;meta name="description" content="Colônia Esperança é uma iniciativa independente dedicada à segurança alimentar e combate à fome em comunidades vulneráveis."&gt;
-&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
-&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;
-&lt;link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,300&amp;display=swap" rel="stylesheet"&gt;
-&lt;style&gt;
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--ivory:#FAF9F6;--green:#1B4332;--green-light:#2D6A4F;--green-mid:#40916C;--gold:#C9A96E;--gold-light:#E8D5B5;--white:#FFFFFF;--text:#2C2C2C;--text-light:#5A5A5A;--radius:8px;--shadow:0 2px 12px rgba(27,67,50,0.08)}
-body{font-family:'DM Sans',sans-serif;background:var(--ivory);color:var(--text);line-height:1.7;min-height:100vh}
-h1,h2,h3,h4{font-family:'Fraunces',serif;color:var(--green);font-weight:600}
-a{text-decoration:none;color:inherit}
-.container{max-width:1140px;margin:0 auto;padding:0 24px}
-header{background:var(--white);border-bottom:2px solid var(--gold-light);position:sticky;top:0;z-index:100}
-.header-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1140px;margin:0 auto;flex-wrap:wrap;gap:12px}
-.brand{text-align:left}
-.brand h1{font-size:1.4rem;margin:0;color:var(--green);letter-spacing:0.5px}
-.brand p{font-size:0.85rem;color:var(--gold);font-weight:500;letter-spacing:1px;text-transform:uppercase}
-nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-nav a{font-weight:500;color:var(--text);transition:color 0.2s;font-size:0.95rem}
-nav a:hover{color:var(--green-light)}
-.lang-switch{display:flex;gap:8px}
-.lang-btn{padding:6px 14px;border:1.5px solid var(--green);background:transparent;color:var(--green);border-radius:20px;cursor:pointer;font-size:0.82rem;font-weight:600;transition:all 0.2s;font-family:'DM Sans',sans-serif}
-.lang-btn:hover{background:var(--green);color:var(--white)}
-.lang-btn.active{background:var(--green);color:var(--white)}
-.hero{text-align:center;padding:100px 24px 80px;background:linear-gradient(180deg,var(--ivory) 0%,var(--green) 100%);color:var(--white)}
-.hero h2{font-size:2.6rem;color:var(--white);margin-bottom:24px;max-width:800px;margin-left:auto;margin-right:auto;line-height:1.25}
-.hero p{font-size:1.15rem;max-width:680px;margin:0 auto 36px;color:rgba(255,255,255,0.9);line-height:1.8}
-.hero .gold-line{width:80px;height:3px;background:var(--gold);margin:0 auto 36px;border-radius:2px}
-.notice{background:var(--green);color:var(--white);padding:28px 24px;text-align:center;font-size:0.92rem;line-height:1.8;border-bottom:4px solid var(--gold)}
-.notice .inner{max-width:800px;margin:0 auto}
-section{padding:80px 24px}
-section h2{font-size:2rem;margin-bottom:20px;text-align:center}
-section .subtitle{font-size:0.95rem;color:var(--text-light);text-align:center;max-width:650px;margin:0 auto 48px}
-section .text{max-width:780px;margin:0 auto;line-height:1.85;font-size:1.05rem;color:var(--text)}
-.mission-vision{background:var(--white)}
-.programs{background:var(--ivory)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1140px;margin:0 auto}
-.card{background:var(--white);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow);border-top:3px solid var(--gold);transition:transform 0.2s}
-.card:hover{transform:translateY(-4px)}
-.card h3{font-size:1.2rem;margin-bottom:12px;color:var(--green)}
-.card p{color:var(--text-light);font-size:0.95rem}
-.pillars{display:flex;gap:32px;justify-content:center;flex-wrap:wrap;margin-top:40px}
-.pillar{text-align:center;min-width:180px}
-.pillar .icon{width:56px;height:56px;border-radius:50%;background:var(--green);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin:0 auto 16px}
-.pillar h4{font-size:1.05rem;color:var(--green);margin-bottom:8px}
-.pillar p{font-size:0.9rem;color:var(--text-light)}
-.participation{background:var(--white)}
-.participation .inner{max-width:700px;margin:0 auto;text-align:center}
-.antifraud{background:#FFF8E1;border:2px solid var(--gold);border-radius:var(--radius);padding:24px;margin-top:40px;text-align:center;font-size:0.95rem;color:var(--text)}
-.antifraud strong{color:var(--green)}
-footer{background:var(--green);color:rgba(255,255,255,0.8);text-align:center;padding:40px 24px;font-size:0.88rem}
-footer p+p{margin-top:8px;font-size:0.82rem;opacity:0.7}
-@media(max-width:768px){
-.hero h2{font-size:1.8rem}
-.header-inner{flex-direction:column;text-align:center}
-nav{justify-content:center}
-.mission-vision h2,.programs h2,.transparency h2{font-size:1.6rem}
-.cards{grid-template-columns:1fr}
-}
-&lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-&lt;header&gt;
-&lt;div class="header-inner"&gt;
-&lt;div class="brand"&gt;
-&lt;h1 data-i18n="brand"&gt;COLÔNIA ESPERANÇA&lt;/h1&gt;
-&lt;p data-i18n="subbrand"&gt;GLOBAL FOOD RELIEF&lt;/p&gt;
-&lt;/div&gt;
-&lt;nav&gt;
-&lt;a href="#missao" data-nav="0"&gt;Nossa missão&lt;/a&gt;
-&lt;a href="#programas" data-nav="1"&gt;Programas&lt;/a&gt;
-&lt;a href="#transparencia" data-nav="2"&gt;Transparência&lt;/a&gt;
-&lt;a href="#participe" data-nav="3"&gt;Participe&lt;/a&gt;
-&lt;/nav&gt;
-&lt;div class="lang-switch"&gt;
-&lt;button class="lang-btn active" data-lang="pt"&gt;PT&lt;/button&gt;
-&lt;button class="lang-btn" data-lang="en"&gt;EN&lt;/button&gt;
-&lt;button class="lang-btn" data-lang="es"&gt;ES&lt;/button&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/header&gt;
-&lt;main&gt;
-&lt;section class="hero"&gt;
-&lt;div class="gold-line"&gt;&lt;/div&gt;
-&lt;h2 data-i18n="hero_h"&gt;A fome não conhece fronteiras. A solidariedade também não.&lt;/h2&gt;
-&lt;p data-i18n="hero_i"&gt;Estamos construindo uma rede de pessoas, empresas e organizações para apoiar a segurança alimentar e levar esperança a comunidades em situação de vulnerabilidade — durante todo o ano.&lt;/p&gt;
-&lt;/section&gt;
-&lt;div class="notice"&gt;
-&lt;div class="inner"&gt;
-&lt;strong data-i18n="notice"&gt;A Colônia Esperança é uma iniciativa independente em fase de estruturação. Ainda não é uma associação ou ONG registrada e, neste momento, não recebe doações. A formalização e os canais oficiais de contribuição serão divulgados aqui quando estiverem concluídos e verificados.&lt;/strong&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;section id="missao" class="mission-vision"&gt;
-&lt;div class="container"&gt;
-&lt;div style="margin-bottom:60px"&gt;
-&lt;h2 data-i18n="m_h"&gt;Transformar solidariedade em alimento, dignidade e oportunidade.&lt;/h2&gt;
-&lt;p class="text" style="margin-top:20px" data-i18n="m_b"&gt;Acreditamos que combater a fome exige mais do que ações pontuais. Exige colaboração local, responsabilidade na gestão dos recursos e compromisso contínuo com as pessoas e comunidades atendidas.&lt;/p&gt;
-&lt;/div&gt;
-&lt;div&gt;
-&lt;h2 data-i18n="v_h"&gt;Uma visão global. Ação responsável em cada comunidade.&lt;/h2&gt;
-&lt;p class="text" style="margin-top:20px" data-i18n="v_b"&gt;Nossa ambição é construir parcerias em diferentes países. A atuação em cada território dependerá de organizações locais confiáveis, conhecimento das necessidades e respeito às leis de cada lugar. Ainda não anunciamos operações internacionais ativas.&lt;/p&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/section&gt;
-&lt;section id="programas" class="programs"&gt;
-&lt;div class="container"&gt;
-&lt;h2&gt;Programas&lt;/h2&gt;
-&lt;p class="subtitle"&gt;Conheça as frentes de atuação da Colônia Esperança.&lt;/p&gt;
-&lt;div class="cards"&gt;
-&lt;div class="card prog-item" data-prog="0"&gt;&lt;h3 class="prog-title"&gt;Natal Sem Fome&lt;/h3&gt;&lt;p class="prog-desc"&gt;Mobilização anual para apoiar famílias durante o período de Natal.&lt;/p&gt;&lt;/div&gt;
-&lt;div class="card prog-item" data-prog="1"&gt;&lt;h3 class="prog-title"&gt;Mesa Solidária&lt;/h3&gt;&lt;p class="prog-desc"&gt;Articulação de refeições e apoio alimentar ao longo do ano.&lt;/p&gt;&lt;/div&gt;
-&lt;div class="card prog-item" data-prog="2"&gt;&lt;h3 class="prog-title"&gt;Cesta Esperança&lt;/h3&gt;&lt;p class="prog-desc"&gt;Organização responsável de cestas e itens essenciais.&lt;/p&gt;&lt;/div&gt;
-&lt;div class="card prog-item" data-prog="3"&gt;&lt;h3 class="prog-title"&gt;Alimento sem Desperdício&lt;/h3&gt;&lt;p class="prog-desc"&gt;Conexão entre produtores, comércio e iniciativas de aproveitamento seguro de alimentos.&lt;/p&gt;&lt;/div&gt;
-&lt;div class="card prog-item" data-prog="4"&gt;&lt;h3 class="prog-title"&gt;Rede Global de Solidariedade&lt;/h3&gt;&lt;p class="prog-desc"&gt;Parcerias com organizações, empresas e voluntários em diferentes regiões.&lt;/p&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/section&gt;
-&lt;section id="transparencia" class="transparency"&gt;
-&lt;div class="container"&gt;
-&lt;h2 data-i18n="t_h"&gt;A confiança se conquista com transparência.&lt;/h2&gt;
-&lt;p class="text" style="margin-top:20px" data-i18n="t_b"&gt;Quando a entidade estiver formalizada e iniciar suas atividades, publicaremos informações sobre receitas, despesas, parceiros, critérios de atendimento e resultados. Não divulgaremos números de impacto sem comprovação.&lt;/p&gt;
-&lt;div class="pillars"&gt;
-&lt;div class="pillar"&gt;&lt;div class="icon"&gt;◆&lt;/div&gt;&lt;h4 class="pillar-title" data-pillar="0"&gt;Recursos rastreáveis&lt;/h4&gt;&lt;p&gt;Cada recurso terá origem e destino documentados.&lt;/p&gt;&lt;/div&gt;
-&lt;div class="pillar"&gt;&lt;div class="icon"&gt;◆&lt;/div&gt;&lt;h4 class="pillar-title" data-pillar="1"&gt;Critérios claros&lt;/h4&gt;&lt;p&gt;Regras de seleção e atendimento conhecidas por todos.&lt;/p&gt;&lt;/div&gt;
-&lt;div class="pillar"&gt;&lt;div class="icon"&gt;◆&lt;/div&gt;&lt;h4 class="pillar-title" data-pillar="2"&gt;Prestação de contas&lt;/h4&gt;&lt;p&gt;Relatórios periódicos de atividades e resultados.&lt;/p&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/section&gt;
-&lt;section id="participe" class="participation"&gt;
-&lt;div class="container"&gt;
-&lt;div class="inner"&gt;
-&lt;h2&gt;Participe&lt;/h2&gt;
-&lt;p style="margin-top:20px;font-size:1.05rem" data-i18n="part"&gt;Preparação de parcerias em andamento.&lt;/p&gt;
-&lt;p style="margin-top:12px;color:var(--text-light)" data-i18n="partb"&gt;Os canais oficiais de contato e doação serão publicados somente após verificação institucional.&lt;/p&gt;
-&lt;div class="antifraud"&gt;
-&lt;strong data-i18n="af"&gt;⚠️ AVISO ANTI-FRAUDE — Não transfira dinheiro nem confie em links de doação até que os canais oficiais sejam publicados neste site.&lt;/strong&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/section&gt;
-&lt;/main&gt;
-&lt;footer&gt;
-&lt;div class="container"&gt;
-&lt;p data-i18n="f"&gt;© 2026 Colônia Esperança — Global Food Relief. Iniciativa independente em fase de estruturação. Sem associação ou ONG registrada.&lt;/p&gt;
-&lt;p&gt;Este site não coleta dados pessoais, não exibe números de impacto e não realiza doações online.&lt;/p&gt;
-&lt;/div&gt;
-&lt;/footer&gt;
+&lt;html lang="pt-BR"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;&lt;meta name="description" content="Colônia Esperança — iniciativa global em estruturação para combater a fome e restaurar a esperança."&gt;&lt;title&gt;Colônia Esperança | Global Food Relief&lt;/title&gt;&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;&lt;link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet"&gt;&lt;style&gt;
+:root{--green:#174b3a;--deep:#10382d;--gold:#c99b48;--cream:#f7f5ef;--ink:#26342e;--muted:#68756e;--white:#fff}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.65}header{height:78px;padding:0 max(6vw,24px);display:flex;align-items:center;justify-content:space-between;background:#fff} .brand{font-family:Fraunces,serif;color:var(--green);font-size:22px;font-weight:700;line-height:1.1}.brand small{display:block;font:10px 'DM Sans';letter-spacing:2px;color:var(--gold);margin-top:5px}nav{display:flex;gap:22px;align-items:center}a{color:inherit;text-decoration:none}nav a{font-size:13px;color:var(--muted)}select{padding:9px;border:1px solid #ddd;border-radius:20px;background:white}.hero{background:var(--green);color:white;padding:100px max(8vw,24px) 105px;position:relative;overflow:hidden}.hero:after{content:'✳';position:absolute;right:9%;top:5%;font-size:250px;color:#ffffff0c}.eyebrow{color:#e3c17d;letter-spacing:2px;text-transform:uppercase;font-size:11px;font-weight:700}.hero h1{font:clamp(42px,6vw,76px)/1.08 Fraunces,serif;max-width:850px;margin:22px 0}.hero p{max-width:650px;color:#e4ece6;font-size:18px}.notice{margin:28px 0 0;padding:17px 20px;border-left:3px solid var(--gold);background:#ffffff12;max-width:760px;font-size:13px;color:#f1f3ed}.section{padding:80px max(8vw,24px)}.section h2{font:clamp(32px,4vw,48px)/1.15 Fraunces,serif;color:var(--green);margin:10px 0 20px}.section p{max-width:760px;color:var(--muted)}.tag{color:#a17b36;letter-spacing:2px;font-size:11px;text-transform:uppercase;font-weight:700}.global{background:#eaece4}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:35px}.card{background:white;padding:26px;border-radius:8px;border-top:3px solid var(--gold)}.card h3{font:23px Fraunces,serif;color:var(--green);margin:0 0 10px}.card p{font-size:14px;margin:0}.pillars{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.pillars span{border:1px solid #d8d9cf;padding:10px 16px;border-radius:30px;color:var(--green);font-size:13px}footer{background:var(--deep);color:#e9eee9;padding:38px max(8vw,24px);font-size:13px}footer p{color:#c3d0c7;max-width:800px}.warn{color:#f0d69f!important} @media(max-width:700px){header{height:auto;padding:18px 20px;align-items:flex-start;gap:15px;flex-wrap:wrap}nav{gap:12px;flex-wrap:wrap}.hero{padding:72px 24px}.section{padding:60px 24px}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;header&gt;&lt;a class="brand" href="#"&gt;COLÔNIA ESPERANÇA&lt;small&gt;GLOBAL FOOD RELIEF&lt;/small&gt;&lt;/a&gt;&lt; av&gt;&lt;a href="#about" data-i="nav1"&gt;Nossa missão&lt;/a&gt;&lt;a href="#programs" data-i="nav2"&gt;Programas&lt;/a&gt;&lt;a href="#transparency" data-i="nav3"&gt;Transparência&lt;/a&gt;&lt;select id="lang" aria-label="Language"&gt;&lt;option value="pt"&gt;Português&lt;/option&gt;&lt;option value="en"&gt;English&lt;/option&gt;&lt;option value="es"&gt;Español&lt;/option&gt;&lt;/select&gt;&lt;/nav&gt;&lt;/header&gt;
+&lt;main&gt;&lt;section class="hero"&gt;&lt;div class="eyebrow" data-i="status"&gt;INICIATIVA EM ESTRUTURAÇÃO · NÃO É ONG REGISTRADA&lt;/div&gt;&lt;h1 data-i="headline"&gt;A fome não conhece fronteiras. A solidariedade também não.&lt;/h1&gt;&lt;p data-i="intro"&gt;Estamos construindo uma rede de pessoas, empresas e organizações para apoiar a segurança alimentar e levar esperança a comunidades em situação de vulnerabilidade — durante todo o ano.&lt;/p&gt;&lt;div class="notice" data-i="notice"&gt;A Colônia Esperança é uma iniciativa independente em fase de estruturação. Ainda não é uma associação ou ONG registrada e, neste momento, não recebe doações. A formalização e os canais oficiais de contribuição serão divulgados aqui quando estiverem concluídos e verificados.&lt;/div&gt;&lt;/section&gt;
+&lt;section class="section" id="about"&gt;&lt;div class="tag" data-i="missiontag"&gt;NOSSA MISSÃO&lt;/div&gt;&lt;h2 data-i="mission"&gt;Transformar solidariedade em alimento, dignidade e oportunidade.&lt;/h2&gt;&lt;p data-i="missionbody"&gt;Acreditamos que combater a fome exige mais do que ações pontuais. Exige colaboração local, responsabilidade na gestão dos recursos e compromisso contínuo com as pessoas e comunidades atendidas.&lt;/p&gt;&lt;/section&gt;
+&lt;section class="section global"&gt;&lt;div class="tag" data-i="visiontag"&gt;VISÃO GLOBAL&lt;/div&gt;&lt;h2 data-i="vision"&gt;Uma visão global. Ação responsável em cada comunidade.&lt;/h2&gt;&lt;p data-i="visionbody"&gt;Nossa ambição é construir parcerias em diferentes países. A atuação em cada território dependerá de organizações locais confiáveis, conhecimento das necessidades e respeito às leis de cada lugar. Ainda não anunciamos operações internacionais ativas.&lt;/p&gt;&lt;/section&gt;
+&lt;section class="section" id="programs"&gt;&lt;div class="tag" data-i="programtag"&gt;COMO QUEREMOS ATUAR&lt;/div&gt;&lt;h2 data-i="programtitle"&gt;Solidariedade que se transforma em ação.&lt;/h2&gt;&lt;div class="cards"&gt;&lt;article class="card"&gt;&lt;h3 data-i="p1"&gt;Natal Sem Fome&lt;/h3&gt;&lt;p data-i="d1"&gt;Mobilização anual para apoiar famílias durante o período de Natal.&lt;/p&gt;&lt;/article&gt;&lt;article class="card"&gt;&lt;h3 data-i="p2"&gt;Mesa Solidária&lt;/h3&gt;&lt;p data-i="d2"&gt;Articulação de refeições e apoio alimentar ao longo do ano.&lt;/p&gt;&lt;/article&gt;&lt;article class="card"&gt;&lt;h3 data-i="p3"&gt;Cesta Esperança&lt;/h3&gt;&lt;p data-i="d3"&gt;Organização responsável de cestas e itens essenciais.&lt;/p&gt;&lt;/article&gt;&lt;article class="card"&gt;&lt;h3 data-i="p4"&gt;Alimento sem Desperdício&lt;/h3&gt;&lt;p data-i="d4"&gt;Conexão entre produtores, comércio e iniciativas de aproveitamento seguro de alimentos.&lt;/p&gt;&lt;/article&gt;&lt;article class="card"&gt;&lt;h3 data-i="p5"&gt;Rede Global de Solidariedade&lt;/h3&gt;&lt;p data-i="d5"&gt;Parcerias com organizações, empresas e voluntários em diferentes regiões.&lt;/p&gt;&lt;/article&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class="section global" id="transparency"&gt;&lt;div class="tag" data-i="transtag"&gt;COMPROMISSO PÚBLICO&lt;/div&gt;&lt;h2 data-i="transtitle"&gt;A confiança se conquista com transparência.&lt;/h2&gt;&lt;p data-i="transbody"&gt;Quando a entidade estiver formalizada e iniciar suas atividades, publicaremos informações sobre receitas, despesas, parceiros, critérios de atendimento e resultados. Não divulgaremos números de impacto sem comprovação.&lt;/p&gt;&lt;div class="pillars"&gt;&lt;span data-i="t1"&gt;Recursos rastreáveis&lt;/span&gt;&lt;span data-i="t2"&gt;Critérios claros&lt;/span&gt;&lt;span data-i="t3"&gt;Prestação de contas&lt;/span&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class="section"&gt;&lt;div class="tag" data-i="parttag"&gt;FAÇA PARTE DA MUDANÇA&lt;/div&gt;&lt;h2 data-i="parttitle"&gt;Estamos preparando os próximos passos.&lt;/h2&gt;&lt;p data-i="partbody"&gt;A construção de parcerias e da estrutura institucional está em andamento. Os canais oficiais de contato e contribuição serão publicados somente após validação institucional.&lt;/p&gt;&lt;/section&gt;&lt;/main&gt;
+&lt;footer&gt;&lt;div class="brand" style="color:white"&gt;COLÔNIA ESPERANÇA&lt;small&gt;GLOBAL FOOD RELIEF&lt;/small&gt;&lt;/div&gt;&lt;p data-i="footer"&gt;Iniciativa independente em fase de estruturação. Não é ONG ou associação registrada. Não recebe doações neste momento.&lt;/p&gt;&lt;p class="warn" data-i="fraud"&gt;Atenção: não transfira valores a pessoas ou contas que afirmem representar esta iniciativa. Canais oficiais só serão divulgados após formalização e verificação.&lt;/p&gt;&lt;p&gt;© &lt;span id="year"&gt;&lt;/span&gt; Colônia Esperança · Global Food Relief&lt;/p&gt;&lt;/footer&gt;
 &lt;script&gt;
-(function(){
-var D={
-pt:{brand:"COLÔNIA ESPERANÇA",subbrand:"GLOBAL FOOD RELIEF",hero_h:"A fome não conhece fronteiras. A solidariedade também não.",hero_i:"Estamos construindo uma rede de pessoas, empresas e organizações para apoiar a segurança alimentar e levar esperança a comunidades em situação de vulnerabilidade — durante todo o ano.",notice:"A Colônia Esperança é uma iniciativa independente em fase de estruturação. Ainda não é uma associação ou ONG registrada e, neste momento, não recebe doações. A formalização e os canais oficiais de contribuição serão divulgados aqui quando estiverem concluídos e verificados.",m_h:"Transformar solidariedade em alimento, dignidade e oportunidade.",m_b:"Acreditamos que combater a fome exige mais do que ações pontuais. Exige colaboração local, responsabilidade na gestão dos recursos e compromisso contínuo com as pessoas e comunidades atendidas.",v_h:"Uma visão global. Ação responsável em cada comunidade.",v_b:"Nossa ambição é construir parcerias em diferentes países. A atuação em cada território dependerá de organizações locais confiáveis, conhecimento das necessidades e respeito às leis de cada lugar. Ainda não anunciamos operações internacionais ativas.",prog:[{t:"Natal Sem Fome",d:"Mobilização anual para apoiar famílias durante o período de Natal."},{t:"Mesa Solidária",d:"Articulação de refeições e apoio alimentar ao longo do ano."},{t:"Cesta Esperança",d:"Organização responsável de cestas e itens essenciais."},{t:"Alimento sem Desperdício",d:"Conexão entre produtores, comércio e iniciativas de aproveitamento seguro de alimentos."},{t:"Rede Global de Solidariedade",d:"Parcerias com organizações, empresas e voluntários em diferentes regiões."}],t_h:"A confiança se conquista com transparência.",t_b:"Quando a entidade estiver formalizada e iniciar suas atividades, publicaremos informações sobre receitas, despesas, parceiros, critérios de atendimento e resultados. Não divulgaremos números de impacto sem comprovação.",pillars:["Recursos rastreáveis","Critérios claros","Prestação de contas"],part_t:"Preparação de parcerias em andamento",part_b:"Os canais oficiais de contato e doação serão publicados somente após verificação institucional.",af:"⚠️ AVISO ANTI-FRAUDE — Não transfira dinheiro nem confie em links de doação até que os canais oficiais sejam publicados neste site.",f:"© 2026 Colônia Esperança — Global Food Relief. Iniciativa independente em fase de estruturação. Sem associação ou ONG registrada.",nav:["Nossa missão","Programas","Transparência","Participe"]},
-en:{brand:"ESPÉRANCA COLONY",subbrand:"GLOBAL FOOD RELIEF",hero_h:"Hunger knows no borders. So does solidarity.",hero_i:"We are building a network of people, companies and organizations to support food security and bring hope to communities in vulnerable situations — all year round.",notice:"Colônia Esperança is an independent initiative in the structuring phase. It is not yet a registered association or NGO and, at this time, does not receive donations. Formalization and official contribution channels will be announced here when completed and verified.",m_h:"Turning solidarity into food, dignity and opportunity.",m_b:"We believe that fighting hunger requires more than one-off actions. It requires local collaboration, responsibility in managing resources and a continuous commitment to the people and communities served.",v_h:"A global vision. Responsible action in every community.",v_b:"Our ambition is to build partnerships in different countries. Operations in each territory will depend on reliable local organizations, knowledge of needs and respect for the laws of each place. We have not yet announced any active international operations.",prog:[{t:"Christmas Without Hunger",d:"Annual drive to support families during the Christmas period."},{t:"Solidarity Table",d:"Coordination of meals and food support throughout the year."},{t:"Hope Basket",d:"Responsible organization of food baskets and essential items."},{t:"Zero Food Waste",d:"Connection between producers, retailers and initiatives for safe food recovery."},{t:"Global Solidarity Network",d:"Partnerships with organizations, companies and volunteers in different regions."}],t_h:"Trust is earned through transparency.",t_b:"When the organization is formalized and begins its activities, we will publish information about income, expenses, partners, service criteria and results. We will not disclose impact numbers without verification.",pillars:["Traceable resources","Clear criteria","Accountability"],part_t:"Partnership preparation underway",part_b:"Official contact and donation channels will be published only after institutional verification.",af:"⚠️ ANTI-FRAUD NOTICE — Do not transfer money or trust donation links until official channels are published on this website.",f:"© 2026 Colônia Esperança — Global Food Relief. Independent initiative in structuring phase. Not a registered association or NGO.",nav:["Our Mission","Programs","Transparency","Get Involved"]},
-es:{brand:"COLONIA ESPERANZA",subbrand:"ALIVIO ALIMENTARIO MUNDIAL",hero_h:"El hambre no conoce fronteras. La solidaridad tampoco.",hero_i:"Estamos construyendo una red de personas, empresas y organizaciones para apoyar la seguridad alimentaria y llevar esperanza a comunidades en situación de vulnerabilidad, durante todo el año.",notice:"La Colonia Esperanza es una iniciativa independiente en fase de estructuración. Aún no es una asociación u ONG registrada y, en este momento, no recibe donaciones. La formalización y los canales oficiales de contribución serán divulgados aquí cuando estén concluidos y verificados.",m_h:"Transformar la solidaridad en alimento, dignidad y oportunidad.",m_b:"Creemos que combatir el hambre exige más que acciones puntuales. Exige colaboración local, responsabilidad en la gestión de los recursos y compromiso continuo con las personas y comunidades atendidas.",v_h:"Una visión global. Acción responsable en cada comunidad.",v_b:"Nuestra ambición es construir alianzas en diferentes países. La actuación en cada territorio dependerá de organizaciones locales confiables, conocimiento de las necesidades y respeto a las leyes de cada lugar. Aún no anunciamos operaciones internacionales activas.",prog:[{t:"Navidad Sin Hambre",d:"Movilización anual para apoyar familias durante el período de Navidad."},{t:"Mesa Solidaria",d:"Articulación de comidas y apoyo alimentario a lo largo del año."},{t:"Canasta Esperanza",d:"Organización responsable de cestas y artículos esenciales."},{t:"Alimento sin Desperdicio",d:"Conexión entre productores, comercio e iniciativas de aprovechamiento seguro de alimentos."},{t:"Red Global de Solidaridad",d:"Alianzas con organizaciones, empresas y voluntarios en diferentes regiones."}],t_h:"La confianza se conquista con transparencia.",t_b:"Cuando la entidad esté formalizada e inicie sus actividades, publicaremos información sobre ingresos, gastos, socios, criterios de atención y resultados. No divulgaremos números de impacto sin comprobación.",pillars:["Recursos rastreables","Criterios claros","Rendición de cuentas"],part_t:"Preparación de alianzas en curso",part_b:"Los canales oficiales de contacto y donación se publicarán únicamente después de la verificación institucional.",af:"⚠️ AVISO ANTI-FRAUDE — No transfiera dinero ni confíe en enlaces de donación hasta que los canales oficiales se publiquen en este sitio.",f:"© 2026 Colonia Esperanza — Alivio Alimentario Mundial. Iniciativa independiente en fase de estructuración. Sin asociación u ONG registrada.",nav:["Nuestra misión","Programas","Transparencia","Participa"]}
-};
-var lang=localStorage.getItem("lang")||"pt";
-function apply(){
-var c=D[lang];
-var keys=["brand","subbrand","hero_h","hero_i","notice","m_h","m_b","v_h","v_b","t_h","t_b","part","partb","af","f"];
-keys.forEach(function(k){var el=document.querySelector('[data-i18n="'+k+'"]');if(el)el.textContent=c[k]});
-var navs=document.querySelectorAll('nav a[data-nav]');
-for(var i=0;i&lt;navs.length;i++){if(c.nav[i])navs[i].textContent=c.nav[i]}
-var progs=document.querySelectorAll('.prog-item');
-for(var i=0;i&lt;progs.length;i++){if(c.prog[i]){progs[i].querySelector('.prog-title').textContent=c.prog[i].t;progs[i].querySelector('.prog-desc').textContent=c.prog[i].d}}
-var pillars=document.querySelectorAll('.pillar-title');
-for(var i=0;i&lt;pillars.length;i++){if(c.pillars[i])pillars[i].textContent=c.pillars[i]}
-document.querySelectorAll('.lang-btn').forEach(function(b){b.classList.remove('active')});
-var ab=document.querySelector('.lang-btn[data-lang="'+lang+'"]');
-if(ab)ab.classList.add('active');
-}
-var btns=document.querySelectorAll('.lang-btn');
-btns.forEach(function(b){b.addEventListener('click',function(){lang=b.getAttribute('data-lang');localStorage.setItem('lang',lang);apply()})});
-apply();
-})();
-&lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+const dict={
+pt:{nav1:'Nossa missão',nav2:'Programas',nav3:'Transparência',status:'INICIATIVA EM ESTRUTURAÇÃO · NÃO É ONG REGISTRADA',headline:'A fome não conhece fronteiras. A solidariedade também não.',intro:'Estamos construindo uma rede de pessoas, empresas e organizações para apoiar a segurança alimentar e levar esperança a comunidades em situação de vulnerabilidade — durante todo o ano.',notice:'A Colônia Esperança é uma iniciativa independente em fase de estruturação. Ainda não é uma associação ou ONG registrada e, neste momento, não recebe doações. A formalização e os canais oficiais de contribuição serão divulgados aqui quando estiverem concluídos e verificados.',missiontag:'NOSSA MISSÃO',mission:'Transformar solidariedade em alimento, dignidade e oportunidade.',missionbody:'Acreditamos que combater a fome exige mais do que ações pontuais. Exige colaboração local, responsabilidade na gestão dos recursos e compromisso contínuo com as pessoas e comunidades atendidas.',visiontag:'VISÃO GLOBAL',vision:'Uma visão global. Ação responsável em cada comunidade.',visionbody:'Nossa ambição é construir parcerias em diferentes países. A atuação em cada território dependerá de organizações locais confiáveis, conhecimento das necessidades e respeito às leis de cada lugar. Ainda não anunciamos operações internacionais ativas.',programtag:'COMO QUEREMOS ATUAR',programtitle:'Solidariedade que se transforma em ação.',p1:'Natal Sem Fome',d1:'Mobilização anual para apoiar famílias durante o período de Natal.',p2:'Mesa Solidária',d2:'Articulação de refeições e apoio alimentar ao longo do ano.',p3:'Cesta Esperança',d3:'Organização responsável de cestas e itens essenciais.',p4:'Alimento sem Desperdício',d4:'Conexão entre produtores, comércio e iniciativas de aproveitamento seguro de alimentos.',p5:'Rede Global de Solidariedade',d5:'Parcerias com organizações, empresas e voluntários em diferentes regiões.',transtag:'COMPROMISSO PÚBLICO',transtitle:'A confiança se conquista com transparência.',transbody:'Quando a entidade estiver formalizada e iniciar suas atividades, publicaremos informações sobre receitas, despesas, parceiros, critérios de atendimento e resultados. Não divulgaremos números de impacto sem comprovação.',t1:'Recursos rastreáveis',t2:'Critérios claros',t3:'Prestação de contas',parttag:'FAÇA PARTE DA MUDANÇA',parttitle:'Estamos preparando os próximos passos.',partbody:'A construção de parcerias e da estrutura institucional está em andamento. Os canais oficiais de contato e contribuição serão publicados somente após validação institucional.',footer:'Iniciativa independente em fase de estruturação. Não é ONG ou associação registrada. Não recebe doações neste momento.',fraud:'Atenção: não transfira valores a pessoas ou contas que afirmem representar esta iniciativa. Canais oficiais só serão divulgados após formalização e verificação.'},
+en:{nav1:'Our mission',nav2:'Programs',nav3:'Transparency',status:'INITIATIVE IN DEVELOPMENT · NOT A REGISTERED NGO',headline:'Hunger knows no borders. Neither does solidarity.',intro:'We are building a network of people, businesses and organizations to support food security and bring hope to vulnerable communities — throughout the year.',notice:'Colônia Esperança is an independent initiative in its development phase. It is not yet a registered association or NGO and does not currently accept donations. Formal registration and official contribution channels will be announced here once completed and verified.',missiontag:'OUR MISSION',mission:'Turning solidarity into food, dignity and opportunity.',missionbody:'We believe fighting hunger requires more than one-off actions. It takes local collaboration, responsible resource management and an ongoing commitment to people and communities.',visiontag:'GLOBAL VISION',vision:'A global vision. Responsible action in every community.',visionbody:'Our ambition is to build partnerships across countries. Work in each territory will depend on trusted local organizations, understanding local needs and respecting local laws. We have not announced active international operations.',programtag:'HOW WE AIM TO HELP',programtitle:'Solidarity turned into action.',p1:'Christmas Without Hunger',d1:'An annual campaign to support families during the Christmas season.',p2:'Solidarity Table',d2:'Connecting meals and food support throughout the year.',p3:'Hope Food Basket',d3:'Responsible distribution planning for food baskets and essential items.',p4:'Food Without Waste',d4:'Connecting producers, retailers and safe food-recovery initiatives.',p5:'Global Solidarity Network',d5:'Partnerships with organizations, businesses and volunteers across regions.',transtag:'PUBLIC COMMITMENT',transtitle:'Trust is earned through transparency.',transbody:'Once the entity is registered and begins operating, we will publish information on income, expenses, partners, assistance criteria and results. We will not publish unverified impact figures.',t1:'Traceable resources',t2:'Clear criteria',t3:'Public accountability',parttag:'BE PART OF THE CHANGE',parttitle:'We are preparing the next steps.',partbody:'Partnership development and institutional structuring are underway. Official contact and contribution channels will be published only after institutional validation.',footer:'Independent initiative in development. Not a registered NGO or association. Not accepting donations at this time.',fraud:'Warning: do not transfer money to people or accounts claiming to represent this initiative. Official channels will only be published after registration and verification.'},
+es:{nav1:'Nuestra misión',nav2:'Programas',nav3:'Transparencia',status:'INICIATIVA EN DESARROLLO · NO ES UNA ONG REGISTRADA',headline:'El hambre no tiene fronteras. La solidaridad tampoco.',intro:'Estamos construyendo una red de personas, empresas y organizaciones para apoyar la seguridad alimentaria y llevar esperanza a comunidades vulnerables durante todo el año.',notice:'Colônia Esperança es una iniciativa independiente en fase de desarrollo. Todavía no es una asociación ni ONG registrada y actualmente no recibe donaciones. La formalización y los canales oficiales de contribución se anunciarán aquí cuando estén completados y verificados.',missiontag:'NUESTRA MISIÓN',mission:'Transformar la solidaridad en alimento, dignidad y oportunidad.',missionbody:'Creemos que combatir el hambre exige más que acciones puntuales. Requiere colaboración local, gestión responsable de recursos y compromiso continuo con las personas y comunidades.',visiontag:'VISIÓN GLOBAL',vision:'Una visión global. Acción responsable en cada comunidad.',visionbody:'Nuestra ambición es crear alianzas en distintos países. La actuación en cada territorio dependerá de organizaciones locales confiables, del conocimiento de las necesidades y del respeto a las leyes locales. Aún no anunciamos operaciones internacionales activas.',programtag:'CÓMO QUEREMOS ACTUAR',programtitle:'Solidaridad que se convierte en acción.',p1:'Navidad Sin Hambre',d1:'Movilización anual para apoyar a familias durante la Navidad.',p2:'Mesa Solidaria',d2:'Articulación de comidas y apoyo alimentario durante todo el año.',p3:'Canasta Esperanza',d3:'Organización responsable de canastas y artículos esenciales.',p4:'Alimentos Sin Desperdicio',d4:'Conexión entre productores, comercios e iniciativas de aprovechamiento seguro de alimentos.',p5:'Red Global de Solidaridad',d5:'Alianzas con organizaciones, empresas y voluntarios en distintas regiones.',transtag:'COMPROMISO PÚBLICO',transtitle:'La confianza se construye con transparencia.',transbody:'Cuando la entidad esté formalizada e i icie sus actividades, publicaremos información sobre ingresos, gastos, socios, criterios de atención y resultados. No publicaremos cifras de impacto sin verificar.',t1:'Recursos rastreables',t2:'Criterios claros',t3:'Rendición de cuentas',parttag:'SÉ PARTE DEL CAMBIO',parttitle:'Estamos preparando los próximos pasos.',partbody:'La creación de alianzas y la estructura institucional están en marcha. Los canales oficiales de contacto y contribución se publicarán solo después de la validación institucional.',footer:'Iniciativa independiente en desarrollo. No es una ONG o asociación registrada. No recibe donaciones en este momento.',fraud:'Atención: no transfieras dinero a personas o cuentas que afirmen representar esta iniciativa. Los canales oficiales solo se publicarán tras la formalización y verificación.'}};
+document.getElementById('lang').addEventListener('change',e=&gt;{const d=dict[e.target.value];document.documentElement.lang=e.target.value==='pt'?'pt-BR':e.target.value;document.querySelectorAll('[data-i]').forEach(el=&gt;{const k=el.dataset.i;if(d[k])el.textContent=d[k]})});document.getElementById('year').textContent=new Date().getFullYear();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
