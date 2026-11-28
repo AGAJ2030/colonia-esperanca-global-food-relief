@@ -1,0 +1,6 @@
+services:
+  - type: static
+    name: colonia-esperanca
+    env: static
+    publishPath: .
+    buildCommand: ""
